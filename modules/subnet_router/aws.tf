@@ -13,7 +13,7 @@
 # limitations under the License.
 
 locals {
-  aws_region_name = data.aws_region.current.name
+  aws_region_name = data.aws_region.current.region
 }
 
 data "aws_region" "current" {}
